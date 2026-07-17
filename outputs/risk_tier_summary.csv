@@ -1,0 +1,6 @@
+risk_tier,accounts,actual_default_rate_pct,avg_predicted_prob_pct,avg_limit_bal
+Very Low,1500,10.47,25.34,342825.12
+Low,1500,11.4,31.93,186440.0
+Medium,1500,13.93,36.67,88486.66666666667
+High,1500,22.07,49.92,128453.33333333333
+Very High,1500,52.73,78.48,91960.0

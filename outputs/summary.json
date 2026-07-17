@@ -1,0 +1,118 @@
+{
+  "n_raw_records": 30000,
+  "n_after_dedup": 30000,
+  "n_accounts": 30000,
+  "overall_next_month_default_rate_pct": 22.12,
+  "delinquency_trend": [
+    {
+      "month": "Month -6",
+      "delinquency_rate_pct": 10.26,
+      "severe_delinquency_rate_pct": 10.26
+    },
+    {
+      "month": "Month -5",
+      "delinquency_rate_pct": 9.89,
+      "severe_delinquency_rate_pct": 9.89
+    },
+    {
+      "month": "Month -4",
+      "delinquency_rate_pct": 11.7,
+      "severe_delinquency_rate_pct": 11.69
+    },
+    {
+      "month": "Month -3",
+      "delinquency_rate_pct": 14.04,
+      "severe_delinquency_rate_pct": 14.03
+    },
+    {
+      "month": "Month -2",
+      "delinquency_rate_pct": 14.79,
+      "severe_delinquency_rate_pct": 14.7
+    },
+    {
+      "month": "Month -1 (latest)",
+      "delinquency_rate_pct": 22.73,
+      "severe_delinquency_rate_pct": 10.43
+    }
+  ],
+  "model_metrics": {
+    "accuracy": 0.745,
+    "precision": 0.443,
+    "recall": 0.595,
+    "f1_score": 0.508,
+    "roc_auc": 0.734,
+    "n_train": 22500,
+    "n_test": 7500
+  },
+  "confusion_matrix": [
+    [
+      4600,
+      1241
+    ],
+    [
+      672,
+      987
+    ]
+  ],
+  "top_risk_drivers": [
+    {
+      "feature": "months_delinquent_count",
+      "coefficient": 0.7498725921593544
+    },
+    {
+      "feature": "LIMIT_BAL",
+      "coefficient": -0.2321696349909409
+    },
+    {
+      "feature": "PAY_3",
+      "coefficient": -0.22614544468582437
+    },
+    {
+      "feature": "PAY_1",
+      "coefficient": 0.21940552359708757
+    },
+    {
+      "feature": "max_delinquency",
+      "coefficient": 0.20891278632181634
+    }
+  ],
+  "risk_tier_summary": [
+    {
+      "risk_tier": "Very Low",
+      "accounts": 1500,
+      "actual_default_rate_pct": 10.47,
+      "avg_predicted_prob_pct": 25.34,
+      "avg_limit_bal": 342825.12
+    },
+    {
+      "risk_tier": "Low",
+      "accounts": 1500,
+      "actual_default_rate_pct": 11.4,
+      "avg_predicted_prob_pct": 31.93,
+      "avg_limit_bal": 186440.0
+    },
+    {
+      "risk_tier": "Medium",
+      "accounts": 1500,
+      "actual_default_rate_pct": 13.93,
+      "avg_predicted_prob_pct": 36.67,
+      "avg_limit_bal": 88486.66666666667
+    },
+    {
+      "risk_tier": "High",
+      "accounts": 1500,
+      "actual_default_rate_pct": 22.07,
+      "avg_predicted_prob_pct": 49.92,
+      "avg_limit_bal": 128453.33333333333
+    },
+    {
+      "risk_tier": "Very High",
+      "accounts": 1500,
+      "actual_default_rate_pct": 52.73,
+      "avg_predicted_prob_pct": 78.48,
+      "avg_limit_bal": 91960.0
+    }
+  ],
+  "high_risk_flagged_accounts": 3000,
+  "high_risk_default_capture_rate_pct": 67.6
+}

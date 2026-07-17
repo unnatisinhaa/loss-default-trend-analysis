@@ -1,0 +1,17 @@
+# Raw data (download separately — see data/README.md)
+data/*.csv
+data/*.xls
+data/*.xlsx
+data/*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
